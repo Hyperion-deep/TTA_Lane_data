@@ -1,0 +1,16 @@
+{
+  "version": "2026-12-20_00-08-15_IST-45111d8d4fee",
+  "published_at": "2026-12-20T00:10:23+05:30",
+  "source_file": "EU_Relo_TTA.csv",
+  "source_mtime": "2026-12-20T00:08:15+05:30",
+  "file": "tta-lanes.csv",
+  "bytes": 34406813,
+  "sha256": "45111d8d4fee29c2a0abf16998b62c54d1e2da053ef7fd3a3f19b6b4216cb7cc",
+  "total_lanes": 1130767,
+  "lanes_with_km": 1130767,
+  "columns": [
+    "lane",
+    "transit_time_minutes",
+    "distance_km"
+  ]
+}
